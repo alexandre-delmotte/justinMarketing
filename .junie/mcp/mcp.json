@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/alexandredelmotte/.config/herd-lite/bin/php",
+            "args": [
+                "/Users/alexandredelmotte/Documents/Projets/justinMarketing/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
